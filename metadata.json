@@ -1,0 +1,6 @@
+{
+  "name": "Safar Oman",
+  "description": "Dual-language smart tourism companion for exploring Oman: AI Baqala & Craft Scanner, heat-aware OMR Itinerary Engine, live Open-Meteo Wadi Safety Radar, and Jebel Akhdar SME Marketplace.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

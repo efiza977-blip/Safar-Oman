@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Cormorant Garamond", "IBM Plex Sans Arabic", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+
+  --color-sandstone-50: #FBF9F5;
+  --color-sandstone-100: #F6F2EA;
+  --color-sandstone-200: #EBE3D5;
+  --color-sandstone-300: #D8CBB6;
+  --color-teal-deep: #0E4D52;
+  --color-teal-dark: #093539;
+  --color-teal-muted: #1B6B70;
+  --color-copper: #B56E37;
+  --color-copper-light: #D29052;
+  --color-ink: #1D1B18;
+  --color-ink-muted: #5C554C;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] {
+    font-family: "IBM Plex Sans Arabic", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  .font-display-serif {
+    font-family: var(--font-display);
+  }
+
+  html[dir="rtl"] .font-display-serif {
+    font-family: "IBM Plex Sans Arabic", "Cormorant Garamond", serif;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
